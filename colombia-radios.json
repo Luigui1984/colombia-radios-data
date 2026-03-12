@@ -1,0 +1,27 @@
+{
+  "departments": [
+    {
+      "name": "Antioquia",
+      "cities": [
+        {
+          "name": "Medellín",
+          "municipalities": [
+            {
+              "name": "Medellín",
+              "stations": [
+                {
+                  "name": "La Mega Medellín",
+                  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_MEGA_MEDELLIN.mp3"
+                },
+                {
+                  "name": "Radio Tiempo Medellín",
+                  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_TIEMPO_MEDELLIN.mp3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
