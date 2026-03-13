@@ -1,21 +1,164 @@
 {
-  "departments": [
+  "Country": [
     {
-      "name": "Antioquia",
+      "name": "Colombia",
       "cities": [
         {
-          "name": "Medellín",
-          "municipalities": [
+                city: 'Armenia',
+                dial: '96.1 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_ARMENIAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_armenia.png'
+            },
             {
-              "name": "Medellín",
-              "stations": [
-                {
-                  "name": "La Mega Medellín",
-                  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_MEGA_MEDELLIN.mp3"
-                },
-                {
-                  "name": "Radio Tiempo Medellín",
-                  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_TIEMPO_MEDELLIN.mp3"
+                city: 'Barranquilla',
+                dial: '92.1 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BARRANQUILLAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_barranquilla.png'
+            },
+            {
+                city: 'Bogotá',
+                dial: '105.9 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_bogota.png'
+            },
+            {
+                city: 'Bucaramanga',
+                dial: '97.7 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BUCARAMANGAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_bucaramanga.png'
+            },
+            {
+                city: 'Cali',
+                dial: '104.5 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CALIAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_cali.png'
+            },
+            {
+                city: 'Cartagena',
+                dial: '90.5 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CARTAGENAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_cartagena.png'
+            },
+            {
+                city: 'Cúcuta',
+                dial: '94.7 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CUCUTAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_cucuta.png'
+            },
+
+            {
+                city: 'Girardot',
+                dial: '1450 AM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_GIRADOTAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_girardot.png'
+            },
+            {
+                city: 'Honda',
+                dial: '90.5 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_HONDAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_honda.png'
+            },
+            {
+                city: 'Ibagué',
+                dial: '94.3 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_IBAGUEAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_ibague.png'
+            },
+            {
+                city: 'La Dorada',
+                dial: '98.7 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_LADORADAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_ladorada.png'
+            },
+            {
+                city: 'Manizales',
+                dial: '89.7 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MANIZALESAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_manizales.png'
+            },
+            {
+                city: 'Medellín',
+                dial: '104.9 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MEDELLINAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_medellin.png'
+            },
+            {
+                city: 'Montería',
+                dial: '90.5 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MONTERIAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_monteria.png'
+            },
+            {
+                city: 'Neiva',
+                dial: '100.3 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_NEIVAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_neiva.png'
+            },
+            {
+                city: 'Pereira',
+                dial: '102.7 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_PEREIRAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_pereira.png'
+            },
+            {
+                city: 'Santa Marta',
+                dial: '97.1 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_SANTAMARTAAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_santamarta.png'
+            },
+            {
+                city: 'Sincelejo',
+                dial: '101.5 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_SINCELEJOAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_sincelejo.png'
+            },
+            {
+                city: 'Valledupar',
+                dial: '93.7 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_VALLEDUPARAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_valledupar.png'
+            },
+            {
+                city: 'Villavicencio',
+                dial: '105.3 FM',
+                streamUrl: 'https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_VILLAVICENCIOAAC.aac?dist=oro_web',
+                image: '/common/images/olimpica_villavicencio.png'
+            }
+        ],
+        currentIndex: 0,
+        currentCity: '',
+        currentDial: '',
+        currentImage: '',
+        currentStreamUrl: '',
+        isPlaying: false
+    },
+    onInit() {
+        if (this.stations && this.stations.length > 0) {
+            const first = this.stations[0];
+            this.currentIndex = 0;
+            this.currentCity = first.city;
+            this.currentDial = first.dial;
+            this.currentImage = first.image;
+            this.currentStreamUrl = first.streamUrl;
+        }
+    },
+    selectStation(e) {
+        const index = e.index;
+        if (index >= 0 && index < this.stations.length) {
+            const station = this.stations[index];
+            this.currentIndex = index;
+            this.currentCity = station.city;
+            this.currentDial = station.dial;
+            this.currentImage = station.image;
+            this.currentStreamUrl = station.streamUrl;
+            this.isPlaying = true;
+        }
+    },
+    togglePlay() {
+        this.isPlaying = !this.isPlaying;
+    }
+}
+
                 }
               ]
             }
