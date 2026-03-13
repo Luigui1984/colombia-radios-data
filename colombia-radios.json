@@ -125,37 +125,7 @@
                 image: '/common/images/olimpica_villavicencio.png'
             }
         ],
-        currentIndex: 0,
-        currentCity: '',
-        currentDial: '',
-        currentImage: '',
-        currentStreamUrl: '',
-        isPlaying: false
-    },
-    onInit() {
-        if (this.stations && this.stations.length > 0) {
-            const first = this.stations[0];
-            this.currentIndex = 0;
-            this.currentCity = first.city;
-            this.currentDial = first.dial;
-            this.currentImage = first.image;
-            this.currentStreamUrl = first.streamUrl;
-        }
-    },
-    selectStation(e) {
-        const index = e.index;
-        if (index >= 0 && index < this.stations.length) {
-            const station = this.stations[index];
-            this.currentIndex = index;
-            this.currentCity = station.city;
-            this.currentDial = station.dial;
-            this.currentImage = station.image;
-            this.currentStreamUrl = station.streamUrl;
-            this.isPlaying = true;
-        }
-    },
-    togglePlay() {
-        this.isPlaying = !this.isPlaying;
+       
     }
 }
 
